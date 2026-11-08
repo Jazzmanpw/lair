@@ -18,9 +18,9 @@ Scene details can link to deeper free-form prep notes when a visible fact needs 
 
 An inquiry reference describes facts the PCs can discover through a particular information-seeking action and check.
 
-In the current vault, the compact identity is usually the in-fiction inquiry action and its target, such as `Идентифицировать магию о рунах над креслом`. Running Mode item prototypes will decide whether the in-app identity should stay action-first, become target-first, use inquiry-type icons, include roll context, or use another scan shape. Regardless of display shape, the authored note should preserve enough identity to distinguish what the PCs are trying to learn about and what kind of inquiry resolves it.
+Author the exact inquiry action and identify what the PCs are investigating. For example, use `Идентифицировать магию` for the action and `руны над креслом` for the target.
 
-Its resolution content contains the skill, DC, adjustments, and effects of the roll. The effects primarily describe the facts disclosed at each relevant degree of success.
+Record the skill, starting DC, relevant adjustments, and any conditions that change or remove the need for a check. Describe what the PCs can discover in free text. If the information varies by degree of success, name each relevant degree and describe what it reveals.
 
 Inquiry references are an intentionally sparse set of prepared discovery interactions. They record places where the author expects inquiry and chooses to spend creative effort in advance. Authoring and Running Mode must not assume that every possible inquiry has been documented; ordinary checks should remain easy to adjudicate through accessible system references.
 

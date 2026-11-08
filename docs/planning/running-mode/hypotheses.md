@@ -224,3 +224,13 @@ needs periodic scanning.
 **Would affect:** Roster mode naming, actor selection state, tactical row ordering, initiative setup, and how session state separates persistent initiative flow from local UI focus.
 
 **How to test:** Prototype tactics with `initiative: null`, using session creature order or alphabetical order and nullable local actor selection. Compare it with active initiative flow while reusing the same `RosterItem` visuals.
+
+## Inquiry-family icons may also work in statblocks
+
+**Hypothesis:** Creature, item, and hazard statblocks can reuse inquiry-family icons where they expose corresponding discovery checks.
+
+**Why it seems plausible:** A familiar visual cue could help the GM recognize the same kind of inquiry in different contexts.
+
+**Would affect:** Inquiry icon vocabulary and the presentation of discovery mechanics in statblocks.
+
+**How to test:** Try a few authored statblocks alongside the inquiry rows. Check whether a Seek/Search icon next to hazard Stealth reads as a way to discover the hazard or as an action the hazard performs.

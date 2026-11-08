@@ -107,7 +107,6 @@ Each entry should use this shape:
 
 **Explore:**
 
-- Target-first inquiry rows with inquiry-type icons and exact mechanical action in T2.
 - Objects, effects, and features as optional authored anchors rather than required scene structure.
 - Smart note parsing or lightweight links that avoid forcing every scene detail into a formal object model.
 - Cases where one inquiry spans several targets, one target has several inquiry modes, or the relevant fact belongs to a cross-scene rule.

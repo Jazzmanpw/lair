@@ -36,4 +36,4 @@ The term does not imply that every situational rule is a formal game-system rule
 
 An inquiry reference is an authored prep note the GM can consult when players seek information through a check. It points to roll-guarded discovery content without implying that every possible inquiry is prepared in advance.
 
-Its authored identity currently records an inquiry action and target, while its in-app T1 identity remains a prototype question. Its resolution content contains the roll mechanics and the facts disclosed by its effects. The [Building Mode content authoring guidance](../building-mode/content-authoring-guidance-draft.md#inquiry-references) owns its authoring shape and expected coverage.
+Its authored identity records an inquiry action and target. Its resolution content contains the roll mechanics and the facts disclosed by its effects. The [Building Mode content authoring guidance](../building-mode/content-authoring-guidance-draft.md#inquiry-references) owns its authoring shape and expected coverage.

@@ -17,7 +17,7 @@ When moving prototypes between active and archived status, use the [Prototype Li
 
 ## Best Next Move
 
-Work on `inquiry-reference-item-internals.md`
+Work on [environmental reminder item internals](./tasks/environmental-reminder-item-internals.md).
 
 ## After scene description and shared triggers/interrups surface prototypes
 
@@ -44,7 +44,7 @@ Component-study notes live beside their Storybook artifacts. The participant and
 
 ## Previous Step
 
-Completed Participant and Roster Internals. The study established an approximately `320px` compact roster, an adjacent group popup with compact group-color marks, informal exploration relevance grouping, and an initiative-ordered tactical roster interleaving PCs and creatures. Inline participant and group A/M placement remains a hypothesis for the shared A/M study.
+The [inquiry reference study](../../../libs/ui/src/running-mode/inquiry-reference/README.md) used Paper to test how the GM finds a prepared check and reads its resolution. The mixed list will give us the context to judge shared row spacing, width, and controls.
 
 ## Design Memory
 

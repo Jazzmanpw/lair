@@ -37,7 +37,7 @@ The Salty Scars room index is at [Salty Scars Lab Room Map](../../salty-scars-la
 
 ## Recommended Prototype Sequence
 
-1. [Inquiry reference item internals](./tasks/inquiry-reference-item-internals.md), establishing the first compact action-and-target and resolution-detail grammar.
+1. [Inquiry reference item internals](../../../libs/ui/src/running-mode/inquiry-reference/README.md), comparing compact identity and expanded check treatments.
 2. [Environmental reminder item internals](./tasks/environmental-reminder-item-internals.md), comparing pending triggers, persistent effects, toggleable effects, and stateful environmental activations.
 3. [Creature interrupt item internals](./tasks/creature-interrupt-item-internals.md), testing formal reactions and triggered free actions against the environmental grammar.
 4. [Custom reminder note item internals](./tasks/custom-reminder-note-item-internals.md), testing view-only free-form reminder fixtures without designing creation flow.

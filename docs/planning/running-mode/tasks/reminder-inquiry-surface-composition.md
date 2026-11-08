@@ -35,6 +35,9 @@ Later Running Mode layout work is the final trial for the number and placement o
 - How do keep, dismiss, recovery, and stale-source treatment affect focus?
 - What aggregate behavior belongs to a lens, filter, sort, or expandable group?
 - How much width and height does each credible alternative require?
+- Which spacing and visible controls work across the actual item types? Use the individual studies' dimensions and actions as inputs.
+
+When comparing inquiry markers with other item types, refer to the [mixed-list recognition pressure](../pressures.md#recognize-inquiry-references-among-other-reminders) for the problem and candidate responses.
 
 ## Guardrails
 

@@ -42,6 +42,13 @@ useful records are not implementation decisions yet. The useful split is:
 This system starts scoped to Running Mode. Elevating it into a whole-project
 system can wait until the Running Mode version has been used enough to evaluate.
 
+**Alternatives considered:**
+
+- **A classic ADR/decision log only:** rejected for now because it creates an
+  awkward home for untested hypotheses and unresolved questions.
+- **A deeper hierarchy by component or topic:** deferred because boundaries are
+  still unstable and cross-cutting ideas would be difficult to place.
+
 **Implications:**
 
 - Store Running Mode findings, hypotheses, and open questions under
@@ -54,13 +61,6 @@ system can wait until the Running Mode version has been used enough to evaluate.
 - Because the files are not grouped by narrower topics, each task must scan all
   three design-memory documents for relevant context and entries it may resolve.
 - Review AI-generated records before relying on them.
-
-**Alternatives considered:**
-
-- **A classic ADR/decision log only:** rejected for now because it creates an
-  awkward home for untested hypotheses and unresolved questions.
-- **A deeper hierarchy by component or topic:** deferred because boundaries are
-  still unstable and cross-cutting ideas would be difficult to place.
 
 ## F002 - Importance, permanence, and physical dimensions are separate layout axes
 
@@ -194,6 +194,12 @@ The width study found that approximately `320px` gives names and tactical contro
 
 Full A/M lists do not belong in normal participant cards. Common creature aspects and inherited group A/Ms repeat across similar participants, make cards much taller, and make exceptional participant-specific information harder to notice. Whether rare individual motivations remain inline is still a hypothesis to test against the shared A/M surface.
 
+**Alternatives considered:**
+
+- **A `240px` default roster:** rejected because long creature names become cramped, though it remains a viable constrained exploration fallback.
+- **A `400px` roster:** rejected because the card content gains little while eye movement and layout cost increase.
+- **Full inline A/M lists:** rejected because repeated shared information makes cards tall and obscures participant-specific differences.
+
 **Implications:**
 
 - Give future Running Mode layouts a roster slot around `320px`.
@@ -202,12 +208,6 @@ Full A/M lists do not belong in normal participant cards. Common creature aspect
 - Keep exploration grouping informal: the primary group (in-conflict in an encounter, non-conflicting out of one) has no title, non-conflicting gets a title only when needed (there's an active encounter, and there are participants that do not oppose an answer to the dramatic question), and out-of-game participants are collapsed and de-emphasized.
 - Merge tactical Flow into an initiative-ordered roster UI that interleaves PCs and creatures. Omit participants without initiative, show only round controls above it, and use explicit flag buttons to change actor.
 - Keep tactical state dense: HP adjustment, conditions, and reaction controls stay close to the name row and add vertical space only when conditions are present.
-
-**Alternatives considered:**
-
-- **A `240px` default roster:** rejected because long creature names become cramped, though it remains a viable constrained exploration fallback.
-- **A `400px` roster:** rejected because the card content gains little while eye movement and layout cost increase.
-- **Full inline A/M lists:** rejected because repeated shared information makes cards tall and obscures participant-specific differences.
 
 ## F008 - Groups use an adjacent popup and colored membership dots
 
@@ -221,18 +221,18 @@ The intent behind opening groups is to see the available groups and what they ca
 
 Small colored dots preserve name-row space and support overlapping memberships. The adjacent popup acts as the legend by showing the same colors with group names.
 
-**Implications:**
-
-- Open the full group set beside the roster using an appropriate positioned popup primitive.
-- Use small color dots for overlapping group memberships; do not spend name-row width on lettered marks.
-- Treat group colors as part of the Running Mode presentation model, subject to the remaining runtime-ownership hypothesis.
-
 **Alternatives considered:**
 
 - **Independent group rows:** rejected because groups have no ordinary tactical state and little compact content beyond A/Ms.
 - **Replacing roster rows with groups:** rejected because it prevents side-by-side comparison, which is valuable for the selected color-dot membership indication strategy.
 - **Inserting groups into roster flow:** rejected because it shifts participant positions and becomes awkward with long rosters.
 - **Large lettered group circles:** rejected because they consume too much of the participant name row.
+
+**Implications:**
+
+- Open the full group set beside the roster using an appropriate positioned popup primitive.
+- Use small color dots for overlapping group memberships; do not spend name-row width on lettered marks.
+- Treat group colors as part of the Running Mode presentation model, subject to the remaining runtime-ownership hypothesis.
 
 ## F009 - Creature participant controls use compact explicit actions
 
@@ -250,6 +250,14 @@ Reaction availability is also universal creature state and important enough duri
 
 The turn action belongs with the other explicit controls on the right. A flag button is easier to click than a small status dot and keeps the card's control alignment coherent.
 
+**Alternatives considered:**
+
+- **Clickable or hoverable participant name for statblock access:** rejected because discoverability and interaction clarity were poor.
+- **HP `+`/`-` buttons:** rejected because common damage and healing amounts require too many clicks.
+- **Editing exact HP directly:** rejected because the GM usually thinks in deltas during play.
+- **Persistent condition input:** rejected because most creatures have no conditions most of the time.
+- **Turn dot on the left:** rejected because it was difficult to click and created awkward spacing.
+
 **Implications:**
 
 - Keep statblock access as an explicit button rather than overloading the participant name.
@@ -258,14 +266,6 @@ The turn action belongs with the other explicit controls on the right. A flag bu
 - Use a compact condition action that reveals entry only when requested; do not render a persistent condition input.
 - Use an explicit flag button to set the actor and indicate the current turn.
 - Preserve the compact right-aligned control rhythm when refining icons or adopting shared button primitives.
-
-**Alternatives considered:**
-
-- **Clickable or hoverable participant name for statblock access:** rejected because discoverability and interaction clarity were poor.
-- **HP `+`/`-` buttons:** rejected because common damage and healing amounts require too many clicks.
-- **Editing exact HP directly:** rejected because the GM usually thinks in deltas during play.
-- **Persistent condition input:** rejected because most creatures have no conditions most of the time.
-- **Turn dot on the left:** rejected because it was difficult to click and created awkward spacing.
 
 ## F010 - Scene details use a bullet list
 
@@ -279,16 +279,16 @@ The raw bullet list keeps independent visible facts compact, easy to scan, and e
 
 This finding selects the practical text representation for current implementation and layout work. It does not rule out future image-led scene-description systems, which require separate authoring and interaction studies before they can justify replacing text.
 
+**Alternatives considered:**
+
+- **Prose:** rejected because combining the facts into a paragraph made individual details harder to scan and relocate.
+- **Labeled fact rows:** rejected because labels and row structure consumed substantially more space without adding useful information or scanning value.
+
 **Implications:**
 
 - Preserve bullet-list behavior when integrating scene details into future layouts.
 - Keep the list concise and allow wrapping inside each coherent fact.
 - Do not add labels or row structure unless the authored data gains a real structure that makes them useful.
-
-**Alternatives considered:**
-
-- **Prose:** rejected because combining the facts into a paragraph made individual details harder to scan and relocate.
-- **Labeled fact rows:** rejected because labels and row structure consumed substantially more space without adding useful information or scanning value.
 
 **Deferred directions:**
 
@@ -305,16 +305,16 @@ This finding selects the practical text representation for current implementatio
 
 Flavor text and scene details have similar reading dimensions but matter at different moments. Reusing the same body preserves the component footprint while keeping introductory narration recoverable. When flavor text is absent, hiding both lens controls avoids presenting a meaningless one-option switch.
 
+**Alternatives considered:**
+
+- **A collapsible block above scene details:** rejected because showing both bodies increased the component's vertical scaling problem and made the surrounding layout pay for entry-time content.
+
 **Implications:**
 
 - Keep scene details as the default persistent body after scene entry.
 - Let flavor text temporarily replace that body without resizing the surrounding layout.
 - Show the flavor/details controls only when flavor text exists.
 - Preserve direct keyboard access as a later interaction concern even when no visible toggle is needed.
-
-**Alternatives considered:**
-
-- **A collapsible block above scene details:** rejected because showing both bodies increased the component's vertical scaling problem and made the surrounding layout pay for entry-time content.
 
 ## F012 - Entrance reminders start closed and draw attention
 
@@ -328,12 +328,93 @@ The attention-drawing control preserves the scene-description scan area, makes t
 
 This finding is expected to be retested in a full layout, where surrounding density, startup behavior, and keyboard shortcuts may change the balance.
 
+**Alternatives considered:**
+
+- **Open the reminder immediately:** rejected as the default because the popup broke out of the layout and felt too disruptive as the first thing shown when navigating to a scene.
+
 **Implications:**
 
 - Use the closed attention state as the default direction for future prototypes and initial implementation.
 - Keep the open-first treatment as a fallback if drawing sufficient attention becomes difficult in a densely packed full-screen layout.
 - Ensure attention is communicated by more than color alone.
 
+## F013 - The target is the primary scan cue in inquiry rows
+
+**When:** Comparing action-first and target-first labels for neighboring rune checks.
+
+**Finding:** Target-first labels made neighboring checks that shared the same action easier to tell apart.
+
+**Why:** The target is what changes from one rune check to the next. Putting it first brings that distinction to the same place in each row.
+
 **Alternatives considered:**
 
-- **Open the reminder immediately:** rejected as the default because the popup broke out of the layout and felt too disruptive as the first thing shown when navigating to a scene.
+- **Lead with the full action.** Highlighting the action helped separate it from the target, but the repeated action still pushed the distinguishing words later in each row.
+
+**Implications:** Lead the compact row with the target.
+
+## F014 - Family-specific colors make inquiry icons easier to distinguish
+
+**When:** Reviewing mixed inquiry rows with different color strategies.
+
+**Finding:** Family-specific colors made the inquiry icons easier to distinguish at a glance.
+
+**Why:** Color gives the GM a second cue to recognize the family while scanning.
+
+**Alternatives considered:**
+
+- **Use distinct shapes with the same color as text.** The shapes were distinguishable on inspection but blended together during scanning.
+- **Give all icons one shared accent.** This made the icons stand out from the text, but the families were still hard to tell apart at a glance.
+
+**Implications:** Use color alongside shape to distinguish inquiry families.
+
+## F015 - Skill and DC in the row can prompt a roll before the GM reads the check
+
+**When:** Reviewing the compact inquiry variant that displayed skill and DC.
+
+**Finding:** Seeing skill and DC in the row made it tempting to call for a roll before opening the check.
+
+**Why:** A skill and DC look like enough information to proceed. The authored conditions can change the DC or make a roll unnecessary, as in the carpet example.
+
+**Alternatives considered:**
+
+- **Add skill and DC to the target-first row.** The extra line gave little information about what the check was for, so it did little to help the GM choose the right row.
+
+**Implications:** Show skill and DC in the expanded check alongside the conditions needed to decide whether and how to roll.
+
+## F016 - Group everything that affects how the check is rolled
+
+**When:** Refining the expanded inquiry check around the vault's existing mechanics and discovery structure.
+
+**Finding:** Grouping adjustments, linked rules, and conditions with the starting DC made the intended roll procedure easier to read as a unit.
+
+**Why:** The starting DC, adjustments, and conditions together tell the GM whether and how to roll. In the carpet check, cleaning the carpet can remove the need to roll entirely.
+
+**Alternatives considered:**
+
+- **Put the adjustment in a separate related-note section.** This pulled the rune adjustment away from the starting DC it modifies.
+
+**Implications:** Keep the action, skill, starting DC, adjustments, and applicable rules together, including conditions that change or remove the need to roll. Visually separate that block from the discovery prose so the roll guidance reads as a unit.
+
+## F017 - Familiar outcome labels make results easy to find
+
+**When:** Reviewing the entrance-door inquiry with four degrees of success.
+
+**Finding:** Bold labels at the start of each outcome paragraph made the results easy to scan.
+
+**Why:** A label in the same position in each paragraph gives the GM a predictable place to look. The format is familiar from the standard PF2e presentation of degrees of success. See [Sense Motive in Player Core](https://2e.aonprd.com/Actions.aspx?ID=2302).
+
+**Implications:** When discovery text has distinct outcomes, lead each outcome paragraph with its bold degree-of-success label.
+
+## F018 - Compact inquiry checks can expand in place
+
+**When:** Comparing inline and adjacent detail with short, long, and structured discovery text in Paper.
+
+**Finding:** Tightening the mechanics and discovery blocks made in-place expansion a credible candidate for quick consultation.
+
+**Why:** Inline expansion keeps detail attached to the selected row. Short checks fit comfortably there, while long discoveries can move following rows substantially.
+
+**Alternatives considered:**
+
+- **Open detail beside the list.** This kept the other rows in place and gave the detail more reading width. It required room for a second pane, which the compact inline version avoided for quick consultation.
+
+**Implications:** Use inline expansion as the working direction for quick consultation. Test the effect of long expansions on neighboring items when composing the surface.
