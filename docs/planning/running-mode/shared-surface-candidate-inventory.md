@@ -28,19 +28,11 @@ Any candidate may carry explicit references to other prep notes or system materi
 - **Inquiry references:** `Вспомнить информацию о костях`, `Идентифицировать магию на двери и в рунах`, and the two restroom rune checks.
 - **Pending environmental triggers:** `Клетки у двери`, `Неустойчивая куча инструментов`, and `Непроходимая комната`.
 - **Persistent environmental effects:** the three-headed dog's `Ужасающее присутствие`.
-- **Toggleable environmental effects:** the owlbear can start and stop thrashing as a free action, unlike always-on auras.
+- **Toggleable environmental effects:** the bearowl can start and stop thrashing as a free action, unlike always-on auras.
 - **Stateful environmental activations:** `Ароматические световые жаровни`, whose activation produces a rolled aroma result that may remain relevant.
 - **Creature interrupts:** the petrified dog's `Клин оружия` and other formal reactions or triggered free actions found during later fixture work.
 - **Custom reminder notes:** scene-entry reminders and view-only free-form reminder fixtures.
 
 The Salty Scars room index is at [Salty Scars Lab Room Map](../../salty-scars-lab-room-map.md). Vault examples are prototype inputs rather than canonical product taxonomy.
-
-## Recommended Prototype Sequence
-
-1. [Inquiry reference item internals](../../../libs/ui/src/running-mode/inquiry-reference/README.md), comparing compact identity and expanded check treatments.
-2. [Environmental reminder item internals](./tasks/environmental-reminder-item-internals.md), comparing pending triggers, persistent effects, toggleable effects, and stateful environmental activations.
-3. [Creature interrupt item internals](./tasks/creature-interrupt-item-internals.md), testing formal reactions and triggered free actions against the environmental grammar.
-4. [Custom reminder note item internals](./tasks/custom-reminder-note-item-internals.md), testing view-only free-form reminder fixtures without designing creation flow.
-5. [Reminder and inquiry surface composition](./tasks/reminder-inquiry-surface-composition.md), comparing reminders alone, lower-weight inquiry references in the same surface, and separate neighboring surfaces.
 
 The [prototype index](./tasks/reminder-inquiry-item-prototypes.md) owns the live execution order. The [shared prototype guidance](./reminder-inquiry-shared-guidance.md) owns common task constraints.

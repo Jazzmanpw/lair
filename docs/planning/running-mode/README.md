@@ -17,7 +17,7 @@ When moving prototypes between active and archived status, use the [Prototype Li
 
 ## Best Next Move
 
-Work on [environmental reminder item internals](./tasks/environmental-reminder-item-internals.md).
+Work on [creature interrupts](./tasks/creature-interrupt-item-internals.md).
 
 ## After scene description and shared triggers/interrups surface prototypes
 
@@ -44,7 +44,7 @@ Component-study notes live beside their Storybook artifacts. The participant and
 
 ## Previous Step
 
-The [inquiry reference study](../../../libs/ui/src/running-mode/inquiry-reference/README.md) used Paper to test how the GM finds a prepared check and reads its resolution. The mixed list will give us the context to judge shared row spacing, width, and controls.
+The [environmental reminder study](../../../libs/ui/src/running-mode/environmental-reminder/README.md) used Paper to test how the GM finds trap triggers, auras and other effects that can come into play if PCs perform specific actions. It was encoded into exactly these two elements: action-hint icons and action-target name. Reminder details were deliberately deferred, and state handling was limited to showing or hiding items only - no "status" line or "dimmed/disabled" state.
 
 ## Design Memory
 

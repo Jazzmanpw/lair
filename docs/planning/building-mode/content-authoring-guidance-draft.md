@@ -28,6 +28,12 @@ Keep deeper descriptions and reusable mechanics in explicitly linked free-form p
 
 Inquiry references are a recurring structured prep-note shape for roll-guarded discovery. Continued adventure prep should test whether that shape stays coherent and whether other recurring prep-note shapes deserve their own runtime treatment.
 
+## Environmental Reminders
+
+Use an environmental reminder for a prepared consequence the GM could miss during play. Identify the place, object, or creature involved, such as `Зал с жаровнями` when the PCs cross it or `Дверь в питомник` when they open it.
+
+When activation produces a random result, keep the outcome table in prep. If the result still matters after activation, record it in a separate runtime note.
+
 ## Situational Rules
 
 A situational rule is the current name for a free-form prep-note usage that provides additional context or mechanics for something that may happen.
@@ -41,7 +47,7 @@ It may describe:
 
 Situational rules relate to the content that gives them context; one rule may support several scenes or other prep units. References allow reusable mechanics to remain in appropriately scoped notes instead of being duplicated. A concise scene detail or inquiry reference can link to a situational rule without absorbing its full procedure.
 
-Checks for manipulating, traversing, physically searching, or otherwise changing a situation have not yet shown a stable dedicated runtime format. For now they should remain in free-form procedure notes unless continued real adventure prep reveals a recurring shape worth prototyping. The seek-facts versus interact-with-the-situation distinction is a working content model to test against continued Lab prep.
+Keep general procedures for manipulating, traversing, physically searching, or otherwise changing a situation in free-form notes. An [environmental reminder](#environmental-reminders) can point to the relevant procedure when a prepared consequence could be missed. Continue testing the distinction between seeking facts and interacting with the situation against real adventure prep.
 
 ## Flavor Text
 

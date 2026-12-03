@@ -418,3 +418,48 @@ This finding is expected to be retested in a full layout, where surrounding dens
 - **Open detail beside the list.** This kept the other rows in place and gave the detail more reading width. It required room for a second pane, which the compact inline version avoided for quick consultation.
 
 **Implications:** Use inline expansion as the working direction for quick consultation. Test the effect of long expansions on neighboring items when composing the surface.
+
+## F019 - Places and objects made hazard reminders easier to recognize
+
+**When:** Reviewing how much the kennel trap and the three-headed dog's aura needed in their rows, then comparing what the label should name across five hazards.
+
+**Finding:** A recognizable place, object, or creature name paired with an icon was enough to identify the kennel trap and the dog's aura.
+
+**Why:** The place or object connects the row to what the players are doing. The icon hints at when the reminder matters, even when the exact procedure takes more explanation.
+
+**Alternatives considered:**
+
+- **Lead with the full condition or the hazard's name.** The full condition made the GM read more to identify the reminder. A hazard name could describe the mechanism without identifying where it mattered.
+- **Name the physical clue.** The five-hazard comparison helped distinguish the prep detail from what the players would refer to. Tripwires can jog the GM's memory, but a player in the brazier hall may only say they're crossing the room.
+- **Show a persistent icon label as secondary text.** The label explained the icon, which was already clear in the two examples that tried it.
+
+**Implications:** Start with a title and icon. Name the relevant place, object, or creature in the title and use the icon to indicate when the GM should look. Add secondary text when real prep shows what it needs to carry. Keep the exact procedure in the revealed detail.
+
+## F020 - Inactive reminders took extra work and offered little value
+
+**When:** Comparing a state label and a muted row for the bearowl's inactive aura, which it can reactivate only on its turn.
+
+**Finding:** Keeping an inactive reminder visible took extra work to communicate its state and offered little help during a scan for things that could matter now.
+
+**Why:** The reminder list draws attention to consequences the GM might need to handle. An inactive entry adds another state to interpret even when it gives the GM nothing to do.
+
+**Alternatives considered:**
+
+- **Keep the row and state its status in text.** The inactive label was easy to miss while scanning.
+- **Keep a muted row.** Muting reduces prominence, but the GM still has to interpret the inactive entry whenever they scan the list.
+
+**Implications:** Hide a reminder while its underlying rule is disabled. Show its state and any controls on the surface where the GM manages that rule. If an action that reactivates the effect can interrupt play, give that action its own reminder while available.
+
+## F021 - A rolled result can outlive its trigger reminder
+
+**When:** Comparing where to keep the brazier aroma after ignition.
+
+**Finding:** A separate runtime note worked for keeping the rolled aroma available once the ignition reminder had served its purpose.
+
+**Why:** An ordinary runtime note is enough to record a useful result. It uses the same note workflow as other details recorded during play.
+
+**Alternatives considered:**
+
+- **Annotate the original reminder.** This would tie the lifetime of the aroma result to a reminder whose trigger was already spent.
+
+**Implications:** When a trigger can no longer apply, remove its reminder from the list. Keep any result the GM still needs in a separate note.

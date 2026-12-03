@@ -58,6 +58,20 @@ Each entry should use this shape:
 - Source attribution, persistence after the session, cleanup, and pruning.
 - How runtime-authored reminders interact with dismissal, recovery, and list filtering.
 
+See the [pressure to make situational changes cheap during play](./pressures.md#make-situational-changes-cheap-during-play) for candidate ways to capture outcomes already described in prep.
+
+## How should environmental reminder details be structured and presented?
+
+**Question:** What should the GM see when opening a reminder, and what should be available through references? What would those choices require of the UI, data models, and authoring guidance?
+
+**Why it matters:** Many environmental reminders draw on statblocks. The reminder study established how to recognize the row. The expanded view still needs to account for how the GM reads and follows the procedure in the workspace.
+
+**Explore:**
+
+- Which parts of the familiar PF2e statblock format help the GM resolve the effect during play.
+- Which details the GM needs together and which can be reached through references.
+- How each presentation fits the [options for opening detail](#does-running-mode-need-a-dedicated-note-reading-area) once the workspace layout has taken shape.
+
 ## Does Running Mode need a dedicated note-reading area?
 
 **Question:** Should expanded reminder, inquiry, and reference content open in local rows, popups, adjacent detail, or a dedicated reading area?

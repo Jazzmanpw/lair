@@ -15,7 +15,7 @@ This file is the human/orchestrator index: it should stay compact, point to the 
 ## Current Study Sequence
 
 1. [Inquiry reference item internals](../../../../libs/ui/src/running-mode/inquiry-reference/README.md)
-2. [Environmental reminder item internals](./environmental-reminder-item-internals.md)
+2. [Environmental reminder item internals](../../../../libs/ui/src/running-mode/environmental-reminder/README.md)
 3. [Creature interrupt item internals](./creature-interrupt-item-internals.md)
 4. [Custom reminder note item internals](./custom-reminder-note-item-internals.md)
 5. [Reminder and inquiry surface composition](./reminder-inquiry-surface-composition.md)
