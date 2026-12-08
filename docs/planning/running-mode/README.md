@@ -36,7 +36,7 @@ The component studies should feed [Running Mode Layout R2 framing](./r2-framing.
 
 `R[n]` means round number `n` of prototyping for one named surface, not a project-wide iteration. Layout R1 generated component-internal studies that feed Layout R2; those side studies do not use round notation unless that particular component later needs another explicit prototyping round.
 
-Component-study notes live beside their Storybook artifacts. The participant and roster note is at [`libs/ui/src/running-mode/roster/README.md`](../../../libs/ui/src/running-mode/roster/README.md).
+Component-study notes live under `libs/ui/src/running-mode/<study>/README.md` and index the study's Paper page or Storybook stories. The [Running Mode agent instructions](./AGENTS.md) own the prototyping and verification workflow.
 
 ## Related Cross-Mode Memory
 

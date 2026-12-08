@@ -28,7 +28,7 @@ The sequence can change when an earlier study exposes a dependency. Do not creat
 Begin surface composition only after the item studies provide:
 
 - credible T1 lines for representative and difficult samples;
-- plausible T2 treatments;
+- enough evidence about detail access and space needs to compare compositions, with deferred detail questions and their possible layout impact explicit;
 - observed runtime-state and annotation needs, such as active/inactive state, dismissal/recovery, source staleness, rolled results, or runtime notes, without treating that list as exhaustive;
 - negative evidence about content that does not scan well;
 - enough density estimates to compose mixed lists without inventing item internals inside the list task.

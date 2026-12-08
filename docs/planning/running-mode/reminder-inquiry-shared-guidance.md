@@ -21,11 +21,11 @@ Each item study should:
 - use representative Russian Salty Scars content and at least one difficult sample;
 - compare materially different internal treatments rather than cosmetic themes;
 - show T1 at realistic list width even before the list is designed;
-- test the item's plausible T2 resolution content and interactions;
+- test T2 content and interactions where they could change the current design decision, and record the possible layout impact of any detail work deliberately deferred;
 - identify explicit reference targets without implementing the future reference browser;
 - distinguish stable input, prototype hypothesis, and questions requiring later list context;
 - record provisional Building Mode implications, especially whether T1 needs explicit authoring;
-- use fixture-only view models while the domain shape remains unsettled.
+- use fixture-only view models for coded prototypes while the domain shape remains unsettled.
 
 Item studies must not settle final grouping, surface count, list dimensions, filtering, ordering, keyboard behavior, or full-layout placement.
 
